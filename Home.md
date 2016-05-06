@@ -1,9 +1,9 @@
 # Welcome to the AtCanFishDat wiki!
 
 1 Schema through the Ages
- 1.1 COMLAND & NAFO
-      1.1.1 Important Tables
-      1.1.2 Scripts for Various Tasks
+ +1.1 COMLAND & NAFO
+      +1.1.1 Important Tables
+      +1.1.2 Scripts for Various Tasks
     -1.2 CL
       -1.2.1 Important Tables
       -1.2.2 Scripts for Various Tasks
